@@ -1,7 +1,7 @@
 # Installation
 ⚠️ Before jailbreaking your device, make an [iCloud/iTunes backup](https://support.apple.com/en-us/HT203977).
 
-## Quick and easy installer for the Raspberry Pi 4 only (recommended):
+## Quick and easy installer for the Raspberry Pi 4 only (recommended)(coming very soon...):
 Download [balenaEtcher](https://www.balena.io/etcher/)\
 Then, download this file.\
 Finally plug your MicroSD Card in your computer, run balenaEtcher, click on "Select Image" and choose the file you've just downloaded, click on "Select target" and select your MicroSD Card and click on "Flash".\
