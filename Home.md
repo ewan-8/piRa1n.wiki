@@ -7,11 +7,6 @@ Welcome to the piRa1n v2 wiki!
 ## ⚠️ Disclaimer
 If you use piRa1n please note that I am in no way responsible for any damage to your devices.
 
-## How does it work?
-piRa1n jailbreaks your iDevice using [Checkra1n](https://checkra.in/).
-
-Connect the Raspberry Pi 4/Banana pi M2 Zero to a powerbank. After that, plug you iDevice to the Pi. Put the iDevice in DFU mode and let piRa1n do the rest!
-
 ## Parts list
 
 - a Raspberry Pi 4 with either 1GB, 2GB, 4GB of RAM (1GB of RAM is enough and cheaper so I recommend the 1GB version) or a Banana pi M2 Zero
