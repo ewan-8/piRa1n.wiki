@@ -20,3 +20,11 @@ If you use piRa1n please note that I am in no way responsible for any damage to 
 - a USB to lightning cable
 - a power bank (For better performances, make sure it supports 5V/3A output.)
 - a MicroSD Card of at least 8GB
+
+## [Install piRa1n on a Raspberry Pi](https://github.com/raspberryenvoie/piRa1n/wiki/Install-piRa1n-on-a-Raspberry-pi-4)
+
+## [Install piRa1n on a Banana pi M2 Zero](https://github.com/raspberryenvoie/piRa1n/wiki/Install-piRa1n-on-a-Banana-pi-M2-Zero)
+
+## [Configuration](https://github.com/raspberryenvoie/piRa1n/wiki/Configuration)
+
+## [Troubleshooting](https://github.com/raspberryenvoie/piRa1n/wiki/Troubleshooting)
