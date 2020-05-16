@@ -1,4 +1,6 @@
 # Install piRa1n on a Banana pi M2 Zero
+⚠️ Before jailbreaking your device, make an [iCloud/iTunes backup](https://support.apple.com/en-us/HT203977).
+
 ## 1. Install and set up Raspbian
 For the Banana pi M2 Zero: Download the [Raspbian image](http://forum.banana-pi.org/t/banana-pi-bpi-m2-zero-new-image-2020-04-10-raspbian-jessie-ap6212-bpi-m2z-sd-emmc-image/10978) and burn it on your MicroSD Card using [balenaEtcher](https://www.balena.io/etcher/).
 
