@@ -1,4 +1,4 @@
-# Installation
+# Install piRa1n on a Raspberry pi 4
 ⚠️ Before jailbreaking your device, make an [iCloud/iTunes backup](https://support.apple.com/en-us/HT203977).
 
 ## Quick and easy installer for the Raspberry Pi 4 only (recommended)(coming very soon...):
