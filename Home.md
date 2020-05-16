@@ -1,1 +1,1 @@
-Welcome to the piRa1n wiki!
+Welcome to the piRa1n v2 wiki!
