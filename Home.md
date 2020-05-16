@@ -1,7 +1,7 @@
 Welcome to the piRa1n v2 wiki!
 
 ## What's new?
-- New quicker and easier installer
+- New quicker and easier installer (piRa1n OS)
 - Switched to Raspbian Lite
 
 ## ⚠️ Disclaimer
