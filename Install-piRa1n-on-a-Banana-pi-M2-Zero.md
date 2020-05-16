@@ -10,4 +10,5 @@ Else: Configure the OS with [this guide](https://www.jamesfmackenzie.com/2017/01
 
 ## 2. Install piRa1n
 Copy and paste the following command into the terminal application and press the enter key.\
-`cd $HOME/ && git clone https://github.com/raspberryenvoie/piRa1n.git && cd piRa1n && sudo chmod +x install_piRa1n.sh && ./install_piRa1n.sh`
+`cd $HOME/ && git clone https://github.com/raspberryenvoie/piRa1n.git && cd piRa1n && sudo chmod +x install_piRa1n.sh && ./install_piRa1n.sh`\
+Now you can jailbreak your device. Note that your Pi will shutdown after each Jailbreak. Check the [configuration page](https://github.com/raspberryenvoie/piRa1n/wiki/Configuration) if you don't want it to shutdown after each Jailbreak.
