@@ -4,8 +4,10 @@
 ## Quick and easy installer for the Raspberry Pi 4 only (recommended)(coming very soon...):
 Download [balenaEtcher](https://www.balena.io/etcher/)\
 Then, download this file.\
-Finally plug your MicroSD Card in your computer, run balenaEtcher, click on "Select Image" and choose the file you've just downloaded, click on "Select target" and select your MicroSD Card and click on "Flash".\
+Finally plug your MicroSD Card in your computer, run balenaEtcher, click on "Select Image" and choose the file you've just downloaded, click on "Select target" and select your MicroSD Card and click on "Flash".
+
 You're done!
+Now you can jailbreak your device. Note that your Pi will shutdown after each Jailbreak. Check the [configuration page](https://github.com/raspberryenvoie/piRa1n/wiki/Configuration) if you don't want it to shutdown after each Jailbreak.
 
 ## Manual Installer:
 ### 1. Install and set up Raspbian
@@ -21,3 +23,5 @@ Optional: Type `sudo raspi-config` and hit enter. Select "Change User Password" 
 ### 2. Install piRa1n
 Copy and paste the following command and press the enter key.\
 `cd $HOME/ && git clone https://github.com/raspberryenvoie/piRa1n.git && cd piRa1n && sudo chmod +x install_piRa1n.sh && ./install_piRa1n.sh`
+
+Now you can jailbreak your device. Note that your Pi will shutdown after each Jailbreak. Check the [configuration page](https://github.com/raspberryenvoie/piRa1n/wiki/Configuration) if you don't want it to shutdown after each Jailbreak.
