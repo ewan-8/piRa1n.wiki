@@ -1,5 +1,6 @@
 # Configuration
-If you used the quick and easy installer (piRa1n OS). Connect your Pi to the Internet with an Ethernet cable.\
+## If you used the quick and easy installer (piRa1n OS)
+Connect your Pi to the Internet with an Ethernet cable.\
 You can also configure the Wi-fi connection:\
 Plug your MicroSD card into your computer and create a file named `wpa_supplicant.conf` with this content:\
 ```
@@ -15,6 +16,8 @@ network={
 ```
 Replace `your_country` with your country code (e.g. fr for France), name_of_your_wifi_hotspot and password.\
 [Find the IP address](https://howchoo.com/g/mjk3m2e2njy/find-your-raspberry-pis-ip-address) of your Pi and connect to it through [SSH](https://www.howtogeek.com/311287/how-to-connect-to-an-ssh-server-from-windows-macos-or-linux/).
+
+Optional: Type `sudo raspi-config` and hit enter. Select "Change User Password" and modify the default password.
 
 ## How to update Checkra1n?
 If your piRa1n box is connected to the Internet and a new version of Checkra1n is available, you can install it by executing this command:
