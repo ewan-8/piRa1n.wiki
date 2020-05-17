@@ -25,6 +25,8 @@ If you use piRa1n please note that I am in no way responsible for any damage to 
 
 ## [Install piRa1n on a Banana pi M2 Zero](https://github.com/raspberryenvoie/piRa1n/wiki/Install-piRa1n-on-a-Banana-pi-M2-Zero)
 
+## [How to use piRa1n](https://github.com/raspberryenvoie/piRa1n/wiki/4.-How-to-use-piRa1n)
+
 ## [Configuration](https://github.com/raspberryenvoie/piRa1n/wiki/Configuration)
 
 ## [Troubleshooting](https://github.com/raspberryenvoie/piRa1n/wiki/Troubleshooting)
