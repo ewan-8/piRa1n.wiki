@@ -1,7 +1,7 @@
 Welcome to the piRa1n wiki!
 
 ## What's new?
-2.1
+2.1 (25/05/20)
 - Checkra1n 0.10.2 support
 
 2.0
