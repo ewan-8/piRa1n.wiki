@@ -1,8 +1,12 @@
-Welcome to the piRa1n v2 wiki!
+Welcome to the piRa1n wiki!
 
-## piRa1n v2 - What's new?
+## What's new?
+2.1
+- Checkra1n 0.10.2 support
+
+2.0
 - piRa1n OS - a quick and easy installer
-- Switched to Raspbian Lite
+- Switch to Raspbian Lite
 
 ## How does piRa1n work?
 piRa1n jailbreaks your iDevice using [Checkra1n](https://checkra.in/).
