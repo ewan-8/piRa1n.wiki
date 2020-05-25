@@ -28,7 +28,7 @@ If you use piRa1n, please note that I am in no way responsible for any damage to
 ## Update from a version 1 of piRa1n
 Follow the installation steps.
 
-## [Install piRa1n on a Raspberry Pi](https://github.com/raspberryenvoie/piRa1n/wiki/2.-Install-piRa1n-on-a-Raspberry-Pi-4)
+## [Install piRa1n on a Raspberry Pi 4](https://github.com/raspberryenvoie/piRa1n/wiki/2.-Install-piRa1n-on-a-Raspberry-Pi-4)
 
 ## [Install piRa1n on a Banana pi M2 Zero](https://github.com/raspberryenvoie/piRa1n/wiki/3.-Install-piRa1n-on-a-Banana-pi-M2-Zero)
 
