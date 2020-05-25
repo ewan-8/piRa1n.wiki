@@ -25,7 +25,7 @@ If you use piRa1n, please note that I am in no way responsible for any damage to
 - a power bank (For better performances, make sure it supports 5V/3A output.)
 - a MicroSD Card of at least 8GB
 
-## Update from a version 1 of piRa1n
+## Update from the version 1 of piRa1n
 Follow all the installation steps for your board.
 
 ## [Install piRa1n on a Raspberry Pi 4](https://github.com/raspberryenvoie/piRa1n/wiki/2.-Install-piRa1n-on-a-Raspberry-Pi-4)
