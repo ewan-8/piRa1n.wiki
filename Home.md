@@ -1,4 +1,4 @@
-Welcome to the piRa1n wiki!
+Welcome to the piRa1n version 2.1 wiki!
 
 ## What's new?
 2.1 (25/05/20)
