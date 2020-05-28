@@ -1,6 +1,12 @@
 Welcome to the piRa1n version 2.1 wiki!
 
 ## What's new?
+3.0 (28/05/20)
+- piRa1n-web (a web interface to configure and update piRa1n)
+- Create a new config script from scratch
+- Add verbose boot
+- Create script to update piRa1n and Checkra1n
+
 2.1 (25/05/20)
 - Checkra1n 0.10.2 support
 
@@ -25,8 +31,8 @@ If you use piRa1n, please note that I am in no way responsible for any damage to
 - a power bank (For better performances, make sure it supports 5V/3A output.)
 - a MicroSD Card of at least 8GB
 
-## Update from the version 1 of piRa1n
-Follow all the installation steps for your board.
+## Update from the version 1 or 2 of piRa1n
+Follow **all** the installation steps for your board.
 
 ## [Install piRa1n on a Raspberry Pi 4](https://github.com/raspberryenvoie/piRa1n/wiki/2.-Install-piRa1n-on-a-Raspberry-Pi-4)
 
