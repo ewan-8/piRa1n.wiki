@@ -21,6 +21,7 @@ You just have to connect the Raspberry Pi 4/Banana pi M2 Zero to a powerbank. Af
 
 ## ⚠️ Disclaimer
 If you use piRa1n, please note that I am in no way responsible for any damage to your devices.
+I recommend to make an [iCloud/iTunes backup](https://support.apple.com/en-us/HT203977) before jailbreaking your device.
 
 ## Parts list
 
