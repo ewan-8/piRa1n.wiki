@@ -5,7 +5,7 @@ Welcome to the piRa1n version 3.0 wiki!
 - piRa1n-web (a web interface to configure and update piRa1n)
 - Create a new config script from scratch
 - Add verbose boot
-- Create script to update piRa1n and Checkra1n
+- Script to update piRa1n and Checkra1n
 
 2.1 (25/05/20)
 - Checkra1n 0.10.2 support
