@@ -17,7 +17,7 @@ Welcome to the piRa1n version 3.0 wiki!
 ## How does piRa1n work?
 piRa1n jailbreaks your iDevice using [Checkra1n](https://checkra.in/).
 
-You just have to connect the Raspberry Pi 4/Banana pi M2 Zero to a powerbank. After that, plug you iDevice to the Pi. Put it in DFU mode and let piRa1n do the rest!
+You just have to connect the Raspberry Pi 4/Banana pi M2 Zero to a powerbank. After that, plug you iDevice to the Pi, put it in recovery mode, then in DFU mode and let piRa1n do the rest!
 
 ## ⚠️ Disclaimer
 If you use piRa1n, please note that I am in no way responsible for any damage to your devices.
