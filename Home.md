@@ -20,7 +20,7 @@ I recommend to make an [iCloud/iTunes backup](https://support.apple.com/en-us/HT
 - a power bank (For better performances, make sure it supports 5V/3A output.)
 - a MicroSD Card of at least 8GB
 
-## [Update piRa1n](https://github.com/raspberryenvoie/piRa1n/wiki/1.-Update-piRa1n)
+## [Update piRa1n and Checkra1n](https://github.com/raspberryenvoie/piRa1n/wiki/1.-Update-piRa1n-and-Checkra1n)
 
 ## [Install piRa1n on a Raspberry Pi 4](https://github.com/raspberryenvoie/piRa1n/wiki/2.-Install-piRa1n-on-a-Raspberry-Pi-4)
 
