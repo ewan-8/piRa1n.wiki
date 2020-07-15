@@ -1,6 +1,6 @@
 Welcome to the piRa1n version 3.0 wiki!
 
-## [What's new?](https://github.com/raspberryenvoie/piRa1n/blob/master/CHANGELOG.MD)
+## [What's new?](https://github.com/raspberryenvoie/piRa1n/blob/master/CHANGELOG.md)
 
 ## How does piRa1n work?
 piRa1n jailbreaks your iDevice using [Checkra1n](https://checkra.in/).\
