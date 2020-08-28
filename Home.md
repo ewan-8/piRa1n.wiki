@@ -27,6 +27,6 @@ I recommend to make an [iCloud/iTunes backup](https://support.apple.com/en-us/HT
 
 ## [Configuration](https://github.com/raspberryenvoie/piRa1n/wiki/5.-Configuration)
 
-## [Install Odysseyra1n](https://github.com/raspberryenvoie/piRa1n/wiki/6.-%5BOptional%5D-Install-Odysseyra1n)
+## [[Optional] Install Odysseyra1n](https://github.com/raspberryenvoie/piRa1n/wiki/6.-%5BOptional%5D-Install-Odysseyra1n)
 
 ## [Troubleshooting](https://github.com/raspberryenvoie/piRa1n/wiki/7.-Troubleshooting)
