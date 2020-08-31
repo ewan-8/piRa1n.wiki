@@ -2,9 +2,9 @@
 Boot in verbose and safe mode.\
 Read to [configuration page](https://github.com/raspberryenvoie/piRa1n/wiki/Configuration) to know how to enable these options.
 
-# piRa1n on a Banana pi M2 Zero isn't working
+# piRa1n on a Banana Pi M2 Zero isn't working
 Try to run this command: `sudo systemctl stop hciuart && sudo systemctl disable hciuart`\
-Note: This command will disable the Bluetooth on your Banana pi M2 Zero.
+Note: This command will disable the Bluetooth on your Banana Pi M2 Zero.
 
 # Reinstalling piRa1n can sometimes solve your issue
 If you used piRa1n-OS:\

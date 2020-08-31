@@ -14,8 +14,8 @@
 ### Parts list
 - a Raspberry Pi 4 with either 1GB, 2GB, 4GB or 8GB of RAM (1GB of RAM is enough and cheaper so I recommend the 1GB version) or a Banana Pi M2 Zero
 - a USB to USB Type-C cable (only for the RPi 4)
-- a USB to micro USB cable (only for the Banana pi M2 Zero)
-- a micro USB to USB adapter (only for the Banana pi M2 Zero)
+- a USB to micro USB cable (only for the Banana Pi M2 Zero)
+- a micro USB to USB adapter (only for the Banana Pi M2 Zero)
 - a USB to lightning cable
 - a power bank (For better performances, make sure it supports 5V/3A output.)
 - a MicroSD Card of at least 8GB
@@ -24,7 +24,7 @@
 
 ### [2. Install piRa1n on a Raspberry Pi 4](https://github.com/raspberryenvoie/piRa1n/wiki/Install-piRa1n-on-a-Raspberry-Pi-4)
 
-### [3. Install piRa1n on a Banana pi M2 Zero](https://github.com/raspberryenvoie/piRa1n/wiki/Install-piRa1n-on-a-Banana-pi-M2-Zero)
+### [3. Install piRa1n on a Banana Pi M2 Zero](https://github.com/raspberryenvoie/piRa1n/wiki/Install-piRa1n-on-a-Banana-Pi-M2-Zero)
 
 ### [4. How to jailbreak](https://github.com/raspberryenvoie/piRa1n/wiki/How-to-jailbreak)
 

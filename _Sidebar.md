@@ -3,7 +3,7 @@
 - [Home](https://github.com/raspberryenvoie/piRa1n/wiki)
 - [Update piRa1n and Checkra1n](https://github.com/raspberryenvoie/piRa1n/wiki/Update-piRa1n-and-Checkra1n)
 - [Install piRa1n on a Raspberry Pi 4](https://github.com/raspberryenvoie/piRa1n/wiki/Install-piRa1n-on-a-Raspberry-Pi-4)
-- [Install piRa1n on a Banana pi M2 Zero](https://github.com/raspberryenvoie/piRa1n/wiki/Install-piRa1n-on-a-Banana-pi-M2-Zero)
+- [Install piRa1n on a Banana Pi M2 Zero](https://github.com/raspberryenvoie/piRa1n/wiki/Install-piRa1n-on-a-Banana-Pi-M2-Zero)
 - [How to jailbreak](https://github.com/raspberryenvoie/piRa1n/wiki/How-to-jailbreak)
 - [Configuration](https://github.com/raspberryenvoie/piRa1n/wiki/Configuration)
 - [[Optional] Install Odysseyra1n](https://github.com/raspberryenvoie/piRa1n/wiki/%5BOptional%5D-Install-Odysseyra1n)
