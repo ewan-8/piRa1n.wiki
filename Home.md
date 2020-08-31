@@ -26,7 +26,7 @@
 
 ### [3. Install piRa1n on a Banana pi M2 Zero](https://github.com/raspberryenvoie/piRa1n/wiki/Install-piRa1n-on-a-Banana-pi-M2-Zero)
 
-### [4. How to jailbreak](https://github.com/raspberryenvoie/piRa1n/wiki/How-to-use-piRa1n)
+### [4. How to jailbreak](https://github.com/raspberryenvoie/piRa1n/wiki/How-to-jailbreak)
 
 ### [5. Configuration](https://github.com/raspberryenvoie/piRa1n/wiki/Configuration)
 

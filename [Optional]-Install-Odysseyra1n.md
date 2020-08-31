@@ -6,7 +6,7 @@ Odysseyra1n is a modern replacement bootstrap (basically a set of compiled tools
 
 # If you've used piRa1n-OS (the quick installer) or you've installed piRa1n-web
 
-Go to the web interface and follow the instruction to install Odysseyra1n.
+[Go to the web interface](https://github.com/raspberryenvoie/piRa1n/wiki/Configuration) and follow the instructions to install Odysseyra1n.
 
 # If you've used the manual installer and piRa1n-web isn't installed
 
