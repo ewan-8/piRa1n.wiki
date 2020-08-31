@@ -1,14 +1,17 @@
-First of all [update piRa1n](https://github.com/raspberryenvoie/piRa1n/wiki/1.-Update-piRa1n-and-Checkra1n).
+# First of all [update piRa1n](https://github.com/raspberryenvoie/piRa1n/wiki/Update-piRa1n-and-Checkra1n).
 
 # What's Odysseyra1n?
+
 Odysseyra1n is a modern replacement bootstrap (basically a set of compiled tools) made by Coolstar that offers better speed and stability using libhooker as injection and hooking library, and some users have better battery life too. It installs Sileo instead of aging Cydia.
 
-# If piRa1n-OS or piRa1n-web is installed
+# If you've used piRa1n-OS (the quick installer) or you've installed piRa1n-web
+
 Go to the web interface and follow the instruction to install Odysseyra1n.
 
-# Else
+# If you've used the manual installer and piRa1n-web isn't installed
+
 1. Restore rootfs
-2. Jailbreak with Checkra1n but don't install Cydia 
+2. Jailbreak with Checkra1n but don't install Cydia
 3. Connect your iDevice to the Pi
 4. Run this command: `/home/pi/piRa1n/odysseyra1n.sh`
 5. Once Sileo is installed, open it, do all the updates and install the libhooker package.
@@ -16,7 +19,6 @@ Go to the web interface and follow the instruction to install Odysseyra1n.
 
 The piRa1n service has been stopped, type `sudo systemctl start piRa1n.service` to restart it.
 
-⚠️ OpenSSH is installed by default.\
-Please change the root password to prevent the possibility of unsavory people remotely logging into your device using the default password.
+**OpenSSH is installed by default. Please change the root password to prevent the possibility of unsavory people remotely logging into your device using the default password.**
 
 Note: You don’t have to reinstall Odysseyra1n after each reboot, just re-jailbreak using Checkra1n.
