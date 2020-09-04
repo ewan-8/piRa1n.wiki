@@ -1,4 +1,4 @@
-<p align="center"><img src="https://gist.githubusercontent.com/raspberryenvoie/9266a96148dd3ae0266a3bbe39b9c4f0/raw/eaad7fc642b830cf6fee044727c8b8b907f1b2a2/piRa1n_logo.png" alt="logo"></p>
+<p align="center"><img src="https://gist.githubusercontent.com/raspberryenvoie/9266a96148dd3ae0266a3bbe39b9c4f0/raw/eaad7fc642b830cf6fee044727c8b8b907f1b2a2/piRa1n_logo.png" alt="logo" width="87,75" height="125"></p>
 
 - [Home](https://github.com/raspberryenvoie/piRa1n/wiki)
 - [Update piRa1n and Checkra1n](https://github.com/raspberryenvoie/piRa1n/wiki/Update-piRa1n-and-Checkra1n)
