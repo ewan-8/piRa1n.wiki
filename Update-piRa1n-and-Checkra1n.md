@@ -8,7 +8,7 @@ Connect your Pi to the internet with an Ethernet cable or using WI-FI.
 
 #### Using WI-FI
 
-1. Plug the MicroSD card into your computer and create a file named `wpa_supplicant.conf` with this content:
+1. Plug the MicroSD card into your computer and create a file named `wpa_supplicant.conf` in the `boot` partition with this content:
 
 ```
 country=your_country
