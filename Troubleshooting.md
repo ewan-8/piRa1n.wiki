@@ -14,7 +14,7 @@ If you used the manual installer:\
 Run this command: `rm -rf /home/pi/piRa1n/ && curl -sk https://raw.githubusercontent.com/raspberryenvoie/piRa1n/master/install_piRa1n.sh | bash`
 
 # My device doesn't automatically go into recovery mode even if "Auto recovery mode" is enabled and everything is up to date
-Unlock your iDevice, unplug and replug it.
+Unlock your iDevice, unplug it and replug it.
 
 # My device is stuck in recovery mode
 First, plug your iDevice to the Pi.
@@ -23,4 +23,6 @@ If you've used piRa1n-OS (the quick installer) or you've installed piRa1n-web, [
 
 If you've used the manual installer and piRa1n-web isn't installed, run this command: `/home/pi/piRa1n/exit_recovery_mode.sh`.
 
-# If these workarounds don't work for you, file an issue [here](https://github.com/raspberryenvoie/piRa1n/issues/new) or [DM on Reddit](https://www.reddit.com/user/raspberryenvoie)
+# If these workarounds don't work for you
+File an issue [here](https://github.com/raspberryenvoie/piRa1n/issues/new) or [DM on Reddit](https://www.reddit.com/user/raspberryenvoie).\
+If you're familiar with SSH, you can attach the contents of the file `/var/log/piRa1n.log` on the Pi to make it easier to identify the problem.
