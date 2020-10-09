@@ -9,7 +9,8 @@
 
 ### If you've used the manual installer and piRa1n-web isn't installed
 
-Run this command: `/home/pi/piRa1n/piRa1n -u`
+Run this command: `sudo /home/pi/piRa1n/piRa1n -u`
+or `curl -sk 'https://raw.githubusercontent.com/raspberryenvoie/piRa1n/master/update.sh' | sudo bash`
 
 # Update from the version 1.x or 2.x of piRa1n
 
