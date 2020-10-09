@@ -10,7 +10,7 @@ First, plug your iDevice to the Pi.
 
 If you've used piRa1n-OS (the quick installer) or you've installed piRa1n-web, go to the web interface and select exit recovery mode.
 
-If you've used the manual installer and piRa1n-web isn't installed, run this command: `/home/pi/piRa1n/piRa1n -e`.
+If you've used the manual installer and piRa1n-web isn't installed, run this command: `sudo /home/pi/piRa1n/piRa1n -e`.
 
 # Try to reinstall piRa1n
 Follow the installation steps again.

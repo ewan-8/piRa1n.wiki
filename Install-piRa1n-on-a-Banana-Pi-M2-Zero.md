@@ -16,6 +16,6 @@ piRa1n-web is a web interface which lets you easily control piRa1n.
 **Installing piRa1n-web will delete the whole contents of `/var/www/html/` so don't install it if you have some important files in that directory.**
 
 After installing piRa1n, it will ask you if you want to install piRa1n-web too.\
-If you forgot to say yes or you wanted to install it later, run the following command: `/home/pi/piRa1n/piRa1n -i`
+If you forgot to say yes or you wanted to install it later, run the following command: `sudo /home/pi/piRa1n/piRa1n -i`
 
 You're done, you can now jailbreak your device! 🎉
