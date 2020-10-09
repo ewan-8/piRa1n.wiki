@@ -1,6 +1,6 @@
 <h1 align="center">piRa1n</h1>
+<p align="center"><img src="https://gist.githubusercontent.com/raspberryenvoie/9266a96148dd3ae0266a3bbe39b9c4f0/raw/65aca16d3ba11776f5f28a35e6d58c122540d426/piRa1n_logo.png"></p>
 <h3 align="center">Easily turn a Raspberry Pi 4 or a Banana Pi M2 Zero into a portable Checkra1n dongle.</h3>
-<p align="center"><img src="https://gist.githubusercontent.com/raspberryenvoie/9266a96148dd3ae0266a3bbe39b9c4f0/raw/eaad7fc642b830cf6fee044727c8b8b907f1b2a2/piRa1n_logo.png" alt="logo"></p>
 
 ---------
 
@@ -8,7 +8,7 @@
 
 # Important notes
 - piRa1n only works on a Raspberry Pi 4! The other versions of the Raspberry Pi are not supported. However, it works on a Banana Pi M2 Zero.
-- Make an [iCloud/iTunes backup](https://support.apple.com/en-us/HT203977) before using piRa1n, so that you can go back if something goes wrong.
+- Make an [iCloud/iTunes backup](https://support.apple.com/en-us/HT203977) before jailbreaking, so that you can go back if something goes wrong.
 
 # Usage
 ### Parts list
@@ -19,20 +19,6 @@
 - a USB to lightning cable
 - a power bank (For better performances, make sure it supports 5V/3A output.)
 - a MicroSD Card of at least 8GB
-
-### [1. Update piRa1n and Checkra1n](https://github.com/raspberryenvoie/piRa1n/wiki/Update-piRa1n-and-Checkra1n)
-
-### [2. Install piRa1n on a Raspberry Pi 4](https://github.com/raspberryenvoie/piRa1n/wiki/Install-piRa1n-on-a-Raspberry-Pi-4)
-
-### [3. Install piRa1n on a Banana Pi M2 Zero](https://github.com/raspberryenvoie/piRa1n/wiki/Install-piRa1n-on-a-Banana-Pi-M2-Zero)
-
-### [4. How to jailbreak](https://github.com/raspberryenvoie/piRa1n/wiki/How-to-jailbreak)
-
-### [5. Configuration](https://github.com/raspberryenvoie/piRa1n/wiki/Configuration)
-
-### [6. [Optional] Install Odysseyra1n](https://github.com/raspberryenvoie/piRa1n/wiki/%5BOptional%5D-Install-Odysseyra1n)
-
-### [7. Troubleshooting](https://github.com/raspberryenvoie/piRa1n/wiki/Troubleshooting)
 
 # What's new?
 Read the [changelog file](https://github.com/raspberryenvoie/piRa1n/blob/master/CHANGELOG.md).

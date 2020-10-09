@@ -1,7 +1,6 @@
-# Note: Make an [iCloud/iTunes backup](https://support.apple.com/en-us/HT203977) before using piRa1n, so that you can go back if something goes wrong.
+### Make an [iCloud/iTunes backup](https://support.apple.com/en-us/HT203977) before jailbreaking, so that you can go back if something goes wrong.
 
 # How to jailbreak
-
 Once you've installed piRa1n on you Pi, connect it to a power bank and plug your iDevice to the Pi.
 
 piRa1n v4 and above enable "Auto recovery mode" by default, your iDevice should go into recovery mode as soon as it's connected to the Pi. After that, put it into DFU mode.
