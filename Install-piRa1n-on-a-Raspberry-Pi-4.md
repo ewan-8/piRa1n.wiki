@@ -23,7 +23,7 @@ Type `sudo raspi-config` and hit enter. Select `Change User Password` and modify
 
 ### 2. Install piRa1n
 Copy and paste the following command and press the enter key.\
-`curl -sk https://raw.githubusercontent.com/raspberryenvoie/piRa1n/master/install_piRa1n.sh | bash`
+`curl -sk https://raw.githubusercontent.com/raspberryenvoie/piRa1n/master/install_piRa1n.sh | sudo bash`
 
 ### 3. [Optional] Install piRa1n-web
 <details>
