@@ -20,7 +20,7 @@ File an issue [here](https://github.com/raspberryenvoie/piRa1n/issues/new) or [D
 
 Tell me:
 - Which board you're using (Raspberry Pi 4 or Banana Pi M2 Zero)
-- If you're using piRa1n-OS or the manual installation
+- If you've used piRa1n-OS or the manual installation
 - Which iDevice you're trying to jailbreak (e.g. iPhone 6S)
 - What's the problem
 - You can also attach the log. Read the configuration and features page to know how to find it.
