@@ -7,5 +7,5 @@
 - [How to jailbreak](https://github.com/raspberryenvoie/piRa1n/wiki/How-to-jailbreak)
 - [Configuration and features](https://github.com/raspberryenvoie/piRa1n/wiki/Configuration-and-features)
   - [piRa1n-web](https://github.com/raspberryenvoie/piRa1n/wiki/piRa1n-web)
-  - [CLI](https://github.com/raspberryenvoie/piRa1n/wiki/CLI)
+  - [Command Line Interface](https://github.com/raspberryenvoie/piRa1n/wiki/Command-Line-Interface)
 - [Troubleshooting](https://github.com/raspberryenvoie/piRa1n/wiki/Troubleshooting)

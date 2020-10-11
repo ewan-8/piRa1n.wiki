@@ -2,4 +2,4 @@
 Check out [this page](https://github.com/raspberryenvoie/piRa1n/wiki/piRa1n-web).
 
 # If you've used the manual installer and piRa1n-web isn't installed
-Read [this page](https://github.com/raspberryenvoie/piRa1n/wiki/CLI).
+Read [this page](https://github.com/raspberryenvoie/piRa1n/wiki/Command-Line-Interface).
