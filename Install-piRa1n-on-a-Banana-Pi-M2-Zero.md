@@ -8,10 +8,7 @@ Copy and paste the following command and press the enter key.\
 `curl -sk https://raw.githubusercontent.com/raspberryenvoie/piRa1n/master/install_piRa1n.sh | sudo bash`
 
 # 3. [Optional] Install piRa1n-web
-<details>
-<summary>What's piRa1n-web</summary>
 piRa1n-web is a web interface which lets you easily control piRa1n. You can see what it looks like <a href="https://github.com/raspberryenvoie/piRa1n-web">here</a>.
-</details>
 
 **Installing piRa1n-web will delete the whole contents of `/var/www/html/` so don't install it if you have some important files in that directory.**
 
