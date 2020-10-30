@@ -1,4 +1,4 @@
-### When you install the updates, the system, piRa1n, piRa1n-web (if installed) and checkra1n are updated
+### When you install the updates, piRa1n, piRa1n-web (if installed) and checkra1n are updated
 
 # Update from the version 3 and above
 
