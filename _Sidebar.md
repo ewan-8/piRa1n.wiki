@@ -9,3 +9,4 @@
   - [piRa1n-web](https://github.com/raspberryenvoie/piRa1n/wiki/piRa1n-web)
   - [Command Line Interface](https://github.com/raspberryenvoie/piRa1n/wiki/Command-Line-Interface)
 - [Troubleshooting](https://github.com/raspberryenvoie/piRa1n/wiki/Troubleshooting)
+- [Uninstall](https://github.com/raspberryenvoie/piRa1n/wiki/Uninstall)
