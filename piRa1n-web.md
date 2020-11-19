@@ -36,5 +36,6 @@ You can now access the web interface! 🎉 There are multiple features you can e
   - libhooker, a substrate/substitute alternative built from the ground up by Coolstar with speed and stability in mind,
   - Procursus, an open source and modern bootstrap that aims to provide a large set of consistently up-to-date tools and
   - Sileo instead of aging Cydia.
+- **Enter recovery mode**: Useful for A11 chips that don't really like the auto recovery mode setting.
 - **Exit recovery mode**: This is useful if you iDevice is stuck in recovery mode.
 - **View the log**: Lets you see jailbreak and update logs (useful to troubleshoot)

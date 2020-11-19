@@ -43,7 +43,9 @@ The piRa1n service has been stopped, type `sudo /home/pi/piRa1n/piRa1n -S` to st
 
 Note: You don’t have to reinstall odysseyra1n after each reboot, just re-jailbreak using checkra1n.
 
-
+# Enter recovery mode
+Useful for A11 chips that don't really like the auto recovery mode setting.\
+Run `sudo /home/pi/piRa1n/piRa1n -r`
 
 # Exit recovery mode
 This is useful if you iDevice is stuck in recovery mode.\
