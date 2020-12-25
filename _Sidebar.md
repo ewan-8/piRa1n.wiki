@@ -6,7 +6,7 @@
 - [Install piRa1n on a Banana Pi M2 Zero](https://github.com/raspberryenvoie/piRa1n/wiki/Install-piRa1n-on-a-Banana-Pi-M2-Zero)
 - [How to jailbreak](https://github.com/raspberryenvoie/piRa1n/wiki/How-to-jailbreak)
 - [Configuration and features](https://github.com/raspberryenvoie/piRa1n/wiki/Configuration-and-features)
-  - [piRa1n-web](https://github.com/raspberryenvoie/piRa1n/wiki/piRa1n-web)
+  - [piRa1n-web](https://github.com/raspberryenvoie/piRa1n/wiki/piRa1n-web-(web-UI)
   - [Command Line Interface](https://github.com/raspberryenvoie/piRa1n/wiki/Command-Line-Interface)
 - [Troubleshooting](https://github.com/raspberryenvoie/piRa1n/wiki/Troubleshooting)
 - [Uninstall](https://github.com/raspberryenvoie/piRa1n/wiki/Uninstall)
