@@ -6,7 +6,7 @@ The quick installer, piRa1n-OS, is an OS based on Raspberry Pi OS with piRa1n an
 1. Then, download [balenaEtcher](https://www.balena.io/etcher/).
 3. Finally plug your MicroSD Card into your computer, run balenaEtcher, click on "Select Image" and choose the file you've just downloaded. Afterwards click on "Select target", select your MicroSD Card and click on "Flash". **This will erase the entire contents of the MicroSD card.**
 
-Note: The default username and password of piRa1n-OS are `pi` and `jailbreak`.
+Note: The default username and password of piRa1n-OS are `pi` and `jailbreak`. It is highly recommended to change the password if you've enabled SSH.
 
 You're done, you can now jailbreak your device! 🎉
 
@@ -18,7 +18,7 @@ You're done, you can now jailbreak your device! 🎉
 2. Set up Raspberry Pi OS\
 If you have a monitor, a mouse and a keyboard, connect them to the Pi, plug the MicroSD Card into the Raspberry Pi 4 and connect it to your power bank. \
 Otherwise, follow [this guide](https://www.jamesfmackenzie.com/2017/01/02/raspberry-pi-headless-rasbian-install/) from step 3.
-3. The default username and password are: `pi` and `raspberry`. For security purposes, it is recommended to change them.\
+3. The default username and password are: `pi` and `raspberry`. For security purposes, it is recommended to change the password.\
 Type `sudo raspi-config` and hit enter. Select `Change User Password` and modify the default password.
 
 ### 2. Install piRa1n
