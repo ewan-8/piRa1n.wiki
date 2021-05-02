@@ -1,6 +1,6 @@
 # 1. Install and set up Armbian
 
-1. Download [Armbian Buster minimal](https://www.armbian.com/bananapi-m2-zero/#kernels-archive-all)
+1. Download [Armbian Buster](https://www.armbian.com/bananapi-m2-zero/#kernels-archive-all)
 2. Follow the instructions in the `How to start with Armbian` section at the bottom of the page [here](https://www.armbian.com/).
 
 # 2. Install piRa1n
