@@ -27,7 +27,7 @@ You can now access the web interface! 🎉 There are multiple features you can e
 
 
 # List of all features
-- **Auto recovery mode**: Puts the iDevice in recovery mode as soon as it's connected to the Pi.
+- **Auto recovery mode**: Puts the iDevice in recovery mode as soon as it's connected to the Pi. (Broken on iOS 14.5 and up)
 - **Auto shutdown**: Shut downs the Pi after each Jailbreak.
 - **Safe mode**: Boots the iDevice without loading tweaks in order to remove the problematic one.
 - **Verbose boot**: Lets you see a bunch of text detailing what happens during the boot process.
