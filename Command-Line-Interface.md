@@ -1,7 +1,7 @@
 # Configure a few options
 Run `sudo /home/pi/piRa1n/piRa1n -c` to configure the following options.
 <details>
-<summary>Auto recovery mode</summary>Puts the iDevice in recovery mode as soon as it's connected to the Pi.
+<summary>Auto recovery mode (Broken on iOS 14.5 and up)</summary>Puts the iDevice in recovery mode as soon as it's connected to the Pi.
 </details>
 
 <details>
